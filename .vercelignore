@@ -1,0 +1,14 @@
+.venv
+build
+dist
+models
+node_modules
+outputs
+__pycache__
+web/node_modules
+web/dist
+web/public/wasm
+web/public/model
+*.spec
+*.bat
+*.pyc

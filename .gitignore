@@ -1,0 +1,23 @@
+# Python & Virtualenv
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# PyInstaller build artifacts
+build/
+dist/
+
+# Downloaded AI model weights & generated audio outputs
+models/
+outputs/
+
+# Node & Vite build artifacts
+node_modules/
+web/node_modules/
+web/dist/
+web/public/wasm/
+
+# OS / Editor
+.DS_Store
+Thumbs.db

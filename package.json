@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "@echogarden/espeak-ng-emscripten": "^0.3.5"
+  }
+}
